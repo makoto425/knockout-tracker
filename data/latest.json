@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:41:59.632480+00:00",
+  "generated_at": "2026-12-07T00:46:37.666073+00:00",
   "params": {
     "barrier_ratio": 1.05,
     "horizon_years": 1.0,
@@ -6317,19 +6317,6 @@
       "sigma": 0.2944,
       "mu_hist": 0.0865,
       "p_zero_drift": 0.7013,
-      "p_hist_drift": 0.7736
-    },
-    {
-      "ticker": "SITM",
-      "name": "SiTime Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 424.31,
-      "sigma": 0.9742,
-      "mu_hist": 0.2026,
-      "p_zero_drift": 0.7302,
       "p_hist_drift": 0.7736
     },
     {
