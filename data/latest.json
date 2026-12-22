@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:00:54.817020+00:00",
+  "generated_at": "2026-12-22T01:06:07.928687+00:00",
   "params": {
     "barrier_ratio": 1.05,
     "horizon_years": 1.0,
@@ -6271,7 +6271,7 @@
       "sigma": 0.3226,
       "mu_hist": 0.0485,
       "p_zero_drift": 0.7097,
-      "p_hist_drift": 0.7467
+      "p_hist_drift": 0.7468
     },
     {
       "ticker": "LSTR",
@@ -7267,6 +7267,19 @@
       "p_hist_drift": 0.7012
     },
     {
+      "ticker": "GHC",
+      "name": "GRAHAM HOLDINGS COMPANY",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 1121.24,
+      "sigma": 0.2549,
+      "mu_hist": 0.0149,
+      "p_zero_drift": 0.6856,
+      "p_hist_drift": 0.7011
+    },
+    {
       "ticker": "MTZ",
       "name": "MasTec, Inc.",
       "name_zh": "",
@@ -7514,19 +7527,6 @@
       "mu_hist": 0.039,
       "p_zero_drift": 0.6269,
       "p_hist_drift": 0.6927
-    },
-    {
-      "ticker": "GHC",
-      "name": "GRAHAM HOLDINGS COMPANY",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 1106.02,
-      "sigma": 0.2541,
-      "mu_hist": 0.0065,
-      "p_zero_drift": 0.6852,
-      "p_hist_drift": 0.6921
     },
     {
       "ticker": "TOST",
