@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:19:22.737356+00:00",
+  "generated_at": "2026-12-25T23:15:58.525894+00:00",
   "params": {
     "barrier_ratio": 1.05,
     "horizon_years": 1.0,
@@ -3225,6 +3225,19 @@
       "p_hist_drift": 0.8403
     },
     {
+      "ticker": "PM",
+      "name": "Philip Morris International Inc.",
+      "name_zh": "菲利普莫里斯國際",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 184.37,
+      "sigma": 0.2774,
+      "mu_hist": 0.1725,
+      "p_zero_drift": 0.6952,
+      "p_hist_drift": 0.8398
+    },
+    {
       "ticker": "MPWR",
       "name": "Monolithic Power Systems, Inc.",
       "name_zh": "",
@@ -3356,19 +3369,6 @@
       "mu_hist": 0.1348,
       "p_zero_drift": 0.6194,
       "p_hist_drift": 0.8343
-    },
-    {
-      "ticker": "PM",
-      "name": "Philip Morris International Inc.",
-      "name_zh": "菲利普莫里斯國際",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 184.37,
-      "sigma": 0.2768,
-      "mu_hist": 0.1637,
-      "p_zero_drift": 0.6949,
-      "p_hist_drift": 0.8337
     },
     {
       "ticker": "MUSA",
@@ -3534,7 +3534,7 @@
         "S&P500"
       ],
       "s0": 98.54,
-      "sigma": 0.332,
+      "sigma": 0.3319,
       "mu_hist": 0.1711,
       "p_zero_drift": 0.7121,
       "p_hist_drift": 0.8292
@@ -3754,6 +3754,19 @@
       "p_hist_drift": 0.8235
     },
     {
+      "ticker": "FLS",
+      "name": "Flowserve Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 84.65,
+      "sigma": 0.4378,
+      "mu_hist": 0.1869,
+      "p_zero_drift": 0.73,
+      "p_hist_drift": 0.823
+    },
+    {
       "ticker": "RTX",
       "name": "RTX Corporation",
       "name_zh": "雷神技術",
@@ -3870,19 +3883,6 @@
       "mu_hist": 0.2481,
       "p_zero_drift": 0.7395,
       "p_hist_drift": 0.8221
-    },
-    {
-      "ticker": "FLS",
-      "name": "Flowserve Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 84.65,
-      "sigma": 0.4378,
-      "mu_hist": 0.1843,
-      "p_zero_drift": 0.73,
-      "p_hist_drift": 0.8218
     },
     {
       "ticker": "WEX",
@@ -5695,6 +5695,19 @@
       "p_hist_drift": 0.7727
     },
     {
+      "ticker": "RCL",
+      "name": "Royal Caribbean Cruises Ltd.",
+      "name_zh": "皇家加勒比郵輪",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 309.44,
+      "sigma": 0.454,
+      "mu_hist": 0.0817,
+      "p_zero_drift": 0.7317,
+      "p_hist_drift": 0.7726
+    },
+    {
       "ticker": "GXO",
       "name": "GXO Logistics, Inc.",
       "name_zh": "",
@@ -5771,19 +5784,6 @@
       "mu_hist": 0.0882,
       "p_zero_drift": 0.6479,
       "p_hist_drift": 0.7703
-    },
-    {
-      "ticker": "RCL",
-      "name": "Royal Caribbean Cruises Ltd.",
-      "name_zh": "皇家加勒比郵輪",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 309.44,
-      "sigma": 0.4541,
-      "mu_hist": 0.0768,
-      "p_zero_drift": 0.7317,
-      "p_hist_drift": 0.7702
     },
     {
       "ticker": "MIDD",
@@ -6061,6 +6061,19 @@
       "mu_hist": 0.1808,
       "p_zero_drift": 0.7263,
       "p_hist_drift": 0.7624
+    },
+    {
+      "ticker": "ELS",
+      "name": "Equity Lifestyle Properties, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 63.78,
+      "sigma": 0.2025,
+      "mu_hist": 0.0813,
+      "p_zero_drift": 0.6539,
+      "p_hist_drift": 0.7623
     },
     {
       "ticker": "COR",
@@ -6349,19 +6362,6 @@
       "mu_hist": 0.0746,
       "p_zero_drift": 0.6433,
       "p_hist_drift": 0.7519
-    },
-    {
-      "ticker": "ELS",
-      "name": "Equity Lifestyle Properties, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 63.78,
-      "sigma": 0.2017,
-      "mu_hist": 0.0727,
-      "p_zero_drift": 0.6532,
-      "p_hist_drift": 0.7515
     },
     {
       "ticker": "PLD",
@@ -7301,9 +7301,9 @@
       ],
       "s0": 411.76,
       "sigma": 0.3398,
-      "mu_hist": -0.0043,
+      "mu_hist": -0.0025,
       "p_zero_drift": 0.714,
-      "p_hist_drift": 0.7108
+      "p_hist_drift": 0.7122
     },
     {
       "ticker": "VST",
@@ -9918,7 +9918,7 @@
       "idx": [
         "S&P400"
       ],
-      "s0": 33.6,
+      "s0": 33.61,
       "sigma": 0.6547,
       "mu_hist": -0.4,
       "p_zero_drift": 0.7396,
