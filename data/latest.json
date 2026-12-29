@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:43:40.869072+00:00",
+  "generated_at": "2026-12-29T02:08:15.423187+00:00",
   "params": {
     "barrier_ratio": 1.05,
     "horizon_years": 1.0,
@@ -5757,7 +5757,7 @@
       "sigma": 0.3078,
       "mu_hist": 0.0827,
       "p_zero_drift": 0.7055,
-      "p_hist_drift": 0.7711
+      "p_hist_drift": 0.7712
     },
     {
       "ticker": "WFRD",
@@ -7293,6 +7293,19 @@
       "p_hist_drift": 0.7133
     },
     {
+      "ticker": "HUBB",
+      "name": "Hubbell Incorporated",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 447.48,
+      "sigma": 0.3575,
+      "mu_hist": -0.0072,
+      "p_zero_drift": 0.7179,
+      "p_hist_drift": 0.7129
+    },
+    {
       "ticker": "VMI",
       "name": "Valmont Industries, Inc.",
       "name_zh": "",
@@ -7332,6 +7345,19 @@
       "p_hist_drift": 0.7106
     },
     {
+      "ticker": "GHC",
+      "name": "GRAHAM HOLDINGS COMPANY",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 1128.54,
+      "sigma": 0.2547,
+      "mu_hist": 0.0239,
+      "p_zero_drift": 0.6855,
+      "p_hist_drift": 0.7103
+    },
+    {
       "ticker": "WH",
       "name": "Wyndham Hotels & Resorts, Inc.",
       "name_zh": "",
@@ -7356,19 +7382,6 @@
       "mu_hist": 0.0052,
       "p_zero_drift": 0.7053,
       "p_hist_drift": 0.7096
-    },
-    {
-      "ticker": "HUBB",
-      "name": "Hubbell Incorporated",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 444.82,
-      "sigma": 0.3574,
-      "mu_hist": -0.0123,
-      "p_zero_drift": 0.7179,
-      "p_hist_drift": 0.7093
     },
     {
       "ticker": "CVNA",
@@ -7448,19 +7461,6 @@
       "mu_hist": -0.0565,
       "p_zero_drift": 0.7339,
       "p_hist_drift": 0.7063
-    },
-    {
-      "ticker": "GHC",
-      "name": "GRAHAM HOLDINGS COMPANY",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 1124.21,
-      "sigma": 0.2552,
-      "mu_hist": 0.0189,
-      "p_zero_drift": 0.6857,
-      "p_hist_drift": 0.7054
     },
     {
       "ticker": "PII",
@@ -9583,7 +9583,7 @@
       "sigma": 0.2278,
       "mu_hist": -0.0506,
       "p_zero_drift": 0.6712,
-      "p_hist_drift": 0.6087
+      "p_hist_drift": 0.6086
     },
     {
       "ticker": "GPK",
