@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:57:48.529974+00:00",
+  "generated_at": "2027-01-02T00:22:58.422672+00:00",
   "params": {
     "barrier_ratio": 1.05,
     "horizon_years": 1.0,
@@ -138,6 +138,19 @@
       "p_hist_drift": 0.9479
     },
     {
+      "ticker": "HST",
+      "name": "Host Hotels & Resorts, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 23.48,
+      "sigma": 0.2446,
+      "mu_hist": 0.343,
+      "p_zero_drift": 0.6805,
+      "p_hist_drift": 0.9466
+    },
+    {
       "ticker": "BDX",
       "name": "Becton, Dickinson and Company",
       "name_zh": "碧迪醫療",
@@ -242,19 +255,6 @@
       "p_hist_drift": 0.9397
     },
     {
-      "ticker": "HST",
-      "name": "Host Hotels & Resorts, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 23.48,
-      "sigma": 0.2482,
-      "mu_hist": 0.3263,
-      "p_zero_drift": 0.6823,
-      "p_hist_drift": 0.9384
-    },
-    {
       "ticker": "PK",
       "name": "Park Hotels & Resorts Inc.",
       "name_zh": "",
@@ -262,10 +262,10 @@
         "S&P400"
       ],
       "s0": 16.1,
-      "sigma": 0.3204,
+      "sigma": 0.3174,
       "mu_hist": 0.4,
-      "p_zero_drift": 0.7091,
-      "p_hist_drift": 0.9383
+      "p_zero_drift": 0.7083,
+      "p_hist_drift": 0.9393
     },
     {
       "ticker": "CPAY",
@@ -425,6 +425,19 @@
       "p_hist_drift": 0.9282
     },
     {
+      "ticker": "AHR",
+      "name": "American Healthcare REIT, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 63.63,
+      "sigma": 0.2572,
+      "mu_hist": 0.3114,
+      "p_zero_drift": 0.6867,
+      "p_hist_drift": 0.9281
+    },
+    {
       "ticker": "CBOE",
       "name": "Cboe Global Markets, Inc.",
       "name_zh": "",
@@ -451,19 +464,6 @@
       "p_hist_drift": 0.9272
     },
     {
-      "ticker": "AHR",
-      "name": "American Healthcare REIT, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 63.63,
-      "sigma": 0.2579,
-      "mu_hist": 0.3075,
-      "p_zero_drift": 0.687,
-      "p_hist_drift": 0.9261
-    },
-    {
       "ticker": "OVV",
       "name": "Ovintiv Inc.",
       "name_zh": "",
@@ -484,7 +484,7 @@
         "S&P500"
       ],
       "s0": 273.97,
-      "sigma": 0.3652,
+      "sigma": 0.365,
       "mu_hist": 0.4,
       "p_zero_drift": 0.7194,
       "p_hist_drift": 0.9242
@@ -1379,6 +1379,19 @@
       "p_hist_drift": 0.8922
     },
     {
+      "ticker": "DE",
+      "name": "Deere & Company",
+      "name_zh": "迪爾公司",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 615.51,
+      "sigma": 0.3244,
+      "mu_hist": 0.2839,
+      "p_zero_drift": 0.7102,
+      "p_hist_drift": 0.8914
+    },
+    {
       "ticker": "CRL",
       "name": "Charles River Laboratories International, Inc.",
       "name_zh": "",
@@ -1416,19 +1429,6 @@
       "mu_hist": 0.2686,
       "p_zero_drift": 0.7043,
       "p_hist_drift": 0.8903
-    },
-    {
-      "ticker": "DE",
-      "name": "Deere & Company",
-      "name_zh": "迪爾公司",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 615.51,
-      "sigma": 0.3248,
-      "mu_hist": 0.2812,
-      "p_zero_drift": 0.7103,
-      "p_hist_drift": 0.89
     },
     {
       "ticker": "EXR",
@@ -1595,7 +1595,7 @@
       "idx": [
         "S&P400"
       ],
-      "s0": 136.16,
+      "s0": 136.17,
       "sigma": 0.5232,
       "mu_hist": 0.4,
       "p_zero_drift": 0.7366,
@@ -1665,6 +1665,19 @@
       "sigma": 0.2336,
       "mu_hist": 0.2148,
       "p_zero_drift": 0.6745,
+      "p_hist_drift": 0.8829
+    },
+    {
+      "ticker": "EPR",
+      "name": "EPR Properties",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 58.47,
+      "sigma": 0.2349,
+      "mu_hist": 0.2156,
+      "p_zero_drift": 0.6753,
       "p_hist_drift": 0.8829
     },
     {
@@ -1746,19 +1759,6 @@
       "mu_hist": 0.4,
       "p_zero_drift": 0.7376,
       "p_hist_drift": 0.8799
-    },
-    {
-      "ticker": "EPR",
-      "name": "EPR Properties",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 58.47,
-      "sigma": 0.236,
-      "mu_hist": 0.2104,
-      "p_zero_drift": 0.6759,
-      "p_hist_drift": 0.8789
     },
     {
       "ticker": "HAS",
@@ -1931,6 +1931,19 @@
       "p_hist_drift": 0.8708
     },
     {
+      "ticker": "STLD",
+      "name": "Steel Dynamics, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 222.26,
+      "sigma": 0.389,
+      "mu_hist": 0.2751,
+      "p_zero_drift": 0.7236,
+      "p_hist_drift": 0.8705
+    },
+    {
       "ticker": "DBX",
       "name": "Dropbox, Inc. Class A",
       "name_zh": "",
@@ -1955,19 +1968,6 @@
       "mu_hist": 0.2322,
       "p_zero_drift": 0.7055,
       "p_hist_drift": 0.8699
-    },
-    {
-      "ticker": "STLD",
-      "name": "Steel Dynamics, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 222.26,
-      "sigma": 0.3891,
-      "mu_hist": 0.2727,
-      "p_zero_drift": 0.7236,
-      "p_hist_drift": 0.8695
     },
     {
       "ticker": "AM",
@@ -2403,6 +2403,20 @@
       "p_hist_drift": 0.858
     },
     {
+      "ticker": "MDLZ",
+      "name": "Mondelez International, Inc.",
+      "name_zh": "億滋國際",
+      "idx": [
+        "Nasdaq100",
+        "S&P500"
+      ],
+      "s0": 62.79,
+      "sigma": 0.2286,
+      "mu_hist": 0.1791,
+      "p_zero_drift": 0.6716,
+      "p_hist_drift": 0.8576
+    },
+    {
       "ticker": "WAT",
       "name": "Waters Corporation",
       "name_zh": "",
@@ -2623,20 +2637,6 @@
       "mu_hist": 0.2248,
       "p_zero_drift": 0.7209,
       "p_hist_drift": 0.8509
-    },
-    {
-      "ticker": "MDLZ",
-      "name": "Mondelez International, Inc.",
-      "name_zh": "億滋國際",
-      "idx": [
-        "Nasdaq100",
-        "S&P500"
-      ],
-      "s0": 62.79,
-      "sigma": 0.2289,
-      "mu_hist": 0.1709,
-      "p_zero_drift": 0.6718,
-      "p_hist_drift": 0.8507
     },
     {
       "ticker": "TKR",
@@ -2902,6 +2902,19 @@
       "p_hist_drift": 0.8376
     },
     {
+      "ticker": "VTR",
+      "name": "Ventas, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 89.39,
+      "sigma": 0.229,
+      "mu_hist": 0.1555,
+      "p_zero_drift": 0.6719,
+      "p_hist_drift": 0.8375
+    },
+    {
       "ticker": "CCK",
       "name": "Crown Holdings Inc.",
       "name_zh": "",
@@ -3081,19 +3094,6 @@
       "sigma": 0.5268,
       "mu_hist": 0.2397,
       "p_zero_drift": 0.7368,
-      "p_hist_drift": 0.8321
-    },
-    {
-      "ticker": "VTR",
-      "name": "Ventas, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 89.39,
-      "sigma": 0.2302,
-      "mu_hist": 0.1498,
-      "p_zero_drift": 0.6726,
       "p_hist_drift": 0.8321
     },
     {
@@ -3335,6 +3335,19 @@
       "p_hist_drift": 0.8251
     },
     {
+      "ticker": "CDP",
+      "name": "COPT Defense Properties",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 30.8,
+      "sigma": 0.1968,
+      "mu_hist": 0.1347,
+      "p_zero_drift": 0.6493,
+      "p_hist_drift": 0.825
+    },
+    {
       "ticker": "DXCM",
       "name": "DexCom, Inc.",
       "name_zh": "德康醫療",
@@ -3360,6 +3373,19 @@
       "mu_hist": 0.4,
       "p_zero_drift": 0.7342,
       "p_hist_drift": 0.8249
+    },
+    {
+      "ticker": "VLTO",
+      "name": "Veralto Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 115.96,
+      "sigma": 0.2296,
+      "mu_hist": 0.1415,
+      "p_zero_drift": 0.6722,
+      "p_hist_drift": 0.8247
     },
     {
       "ticker": "EHC",
@@ -3399,19 +3425,6 @@
       "mu_hist": 0.1436,
       "p_zero_drift": 0.6812,
       "p_hist_drift": 0.8236
-    },
-    {
-      "ticker": "VLTO",
-      "name": "Veralto Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 115.96,
-      "sigma": 0.2298,
-      "mu_hist": 0.1402,
-      "p_zero_drift": 0.6723,
-      "p_hist_drift": 0.8235
     },
     {
       "ticker": "FCN",
@@ -3762,9 +3775,9 @@
       "idx": [
         "S&P500"
       ],
-      "s0": 85.96,
+      "s0": 85.97,
       "sigma": 0.8517,
-      "mu_hist": 0.3321,
+      "mu_hist": 0.3322,
       "p_zero_drift": 0.7356,
       "p_hist_drift": 0.8149
     },
@@ -3807,19 +3820,6 @@
       "mu_hist": 0.1791,
       "p_zero_drift": 0.7344,
       "p_hist_drift": 0.814
-    },
-    {
-      "ticker": "CDP",
-      "name": "COPT Defense Properties",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 30.8,
-      "sigma": 0.1978,
-      "mu_hist": 0.1244,
-      "p_zero_drift": 0.6501,
-      "p_hist_drift": 0.8134
     },
     {
       "ticker": "NJR",
@@ -3990,6 +3990,19 @@
       "mu_hist": 0.1377,
       "p_zero_drift": 0.7167,
       "p_hist_drift": 0.8068
+    },
+    {
+      "ticker": "EGP",
+      "name": "EastGroup Properties Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 195.77,
+      "sigma": 0.1948,
+      "mu_hist": 0.1178,
+      "p_zero_drift": 0.6476,
+      "p_hist_drift": 0.8063
     },
     {
       "ticker": "FHI",
@@ -4187,6 +4200,19 @@
       "mu_hist": 0.4,
       "p_zero_drift": 0.7251,
       "p_hist_drift": 0.8012
+    },
+    {
+      "ticker": "ITW",
+      "name": "Illinois Tool Works Inc.",
+      "name_zh": "伊利諾工具",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 272.77,
+      "sigma": 0.2155,
+      "mu_hist": 0.1153,
+      "p_zero_drift": 0.6633,
+      "p_hist_drift": 0.8011
     },
     {
       "ticker": "MSCI",
@@ -4412,19 +4438,6 @@
       "p_hist_drift": 0.7962
     },
     {
-      "ticker": "EGP",
-      "name": "EastGroup Properties Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 195.77,
-      "sigma": 0.1963,
-      "mu_hist": 0.1089,
-      "p_zero_drift": 0.6488,
-      "p_hist_drift": 0.7958
-    },
-    {
       "ticker": "RGLD",
       "name": "Royal Gold Inc",
       "name_zh": "",
@@ -4452,6 +4465,19 @@
       "p_hist_drift": 0.7952
     },
     {
+      "ticker": "RRX",
+      "name": "Regal Rexnord Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 163.37,
+      "sigma": 0.5614,
+      "mu_hist": 0.1478,
+      "p_zero_drift": 0.7382,
+      "p_hist_drift": 0.7951
+    },
+    {
       "ticker": "KNX",
       "name": "Knight-Swift Transportation Holdings Inc.",
       "name_zh": "",
@@ -4476,32 +4502,6 @@
       "mu_hist": 0.1135,
       "p_zero_drift": 0.6989,
       "p_hist_drift": 0.7947
-    },
-    {
-      "ticker": "ITW",
-      "name": "Illinois Tool Works Inc.",
-      "name_zh": "伊利諾工具",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 272.77,
-      "sigma": 0.2164,
-      "mu_hist": 0.1091,
-      "p_zero_drift": 0.6639,
-      "p_hist_drift": 0.7944
-    },
-    {
-      "ticker": "RRX",
-      "name": "Regal Rexnord Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 163.37,
-      "sigma": 0.5617,
-      "mu_hist": 0.1457,
-      "p_zero_drift": 0.7382,
-      "p_hist_drift": 0.7943
     },
     {
       "ticker": "SNDK",
@@ -4609,6 +4609,19 @@
       "p_hist_drift": 0.7905
     },
     {
+      "ticker": "ENSG",
+      "name": "The Ensign Group, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 196.63,
+      "sigma": 0.2996,
+      "mu_hist": 0.1086,
+      "p_zero_drift": 0.703,
+      "p_hist_drift": 0.7905
+    },
+    {
       "ticker": "HQY",
       "name": "HealthEquity, Inc",
       "name_zh": "",
@@ -4620,19 +4633,6 @@
       "mu_hist": 0.1109,
       "p_zero_drift": 0.7163,
       "p_hist_drift": 0.7905
-    },
-    {
-      "ticker": "ENSG",
-      "name": "The Ensign Group, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 196.63,
-      "sigma": 0.2996,
-      "mu_hist": 0.1082,
-      "p_zero_drift": 0.703,
-      "p_hist_drift": 0.7903
     },
     {
       "ticker": "HRB",
@@ -5473,6 +5473,19 @@
       "p_hist_drift": 0.7662
     },
     {
+      "ticker": "BMY",
+      "name": "Bristol-Myers Squibb Company",
+      "name_zh": "必治妥施貴寶",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 55.3,
+      "sigma": 0.3198,
+      "mu_hist": 0.0748,
+      "p_zero_drift": 0.709,
+      "p_hist_drift": 0.7659
+    },
+    {
       "ticker": "J",
       "name": "Jacobs Solutions Inc.",
       "name_zh": "",
@@ -5617,6 +5630,19 @@
       "p_hist_drift": 0.7624
     },
     {
+      "ticker": "CTRE",
+      "name": "CareTrust REIT, Inc",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 37.95,
+      "sigma": 0.2428,
+      "mu_hist": 0.0774,
+      "p_zero_drift": 0.6796,
+      "p_hist_drift": 0.7621
+    },
+    {
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
       "name_zh": "Meta（臉書）",
@@ -5711,19 +5737,6 @@
       "p_hist_drift": 0.7576
     },
     {
-      "ticker": "BMY",
-      "name": "Bristol-Myers Squibb Company",
-      "name_zh": "必治妥施貴寶",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 55.3,
-      "sigma": 0.3204,
-      "mu_hist": 0.0634,
-      "p_zero_drift": 0.7091,
-      "p_hist_drift": 0.7576
-    },
-    {
       "ticker": "SHOP",
       "name": "Shopify Inc.",
       "name_zh": "",
@@ -5748,6 +5761,19 @@
       "mu_hist": 0.0569,
       "p_zero_drift": 0.7213,
       "p_hist_drift": 0.7573
+    },
+    {
+      "ticker": "WTW",
+      "name": "Willis Towers Watson Public Limited Company",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 351.32,
+      "sigma": 0.2816,
+      "mu_hist": 0.0676,
+      "p_zero_drift": 0.6968,
+      "p_hist_drift": 0.7571
     },
     {
       "ticker": "EQH",
@@ -5790,6 +5816,19 @@
       "p_hist_drift": 0.7569
     },
     {
+      "ticker": "LECO",
+      "name": "Lincoln Electric Holdings Inc",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 254.49,
+      "sigma": 0.3356,
+      "mu_hist": 0.0605,
+      "p_zero_drift": 0.713,
+      "p_hist_drift": 0.7568
+    },
+    {
       "ticker": "VRT",
       "name": "Vertiv Holdings Co",
       "name_zh": "",
@@ -5828,32 +5867,6 @@
       "mu_hist": 0.055,
       "p_zero_drift": 0.7184,
       "p_hist_drift": 0.7551
-    },
-    {
-      "ticker": "WTW",
-      "name": "Willis Towers Watson Public Limited Company",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 351.32,
-      "sigma": 0.2818,
-      "mu_hist": 0.0649,
-      "p_zero_drift": 0.6968,
-      "p_hist_drift": 0.7548
-    },
-    {
-      "ticker": "LECO",
-      "name": "Lincoln Electric Holdings Inc",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 254.49,
-      "sigma": 0.336,
-      "mu_hist": 0.0571,
-      "p_zero_drift": 0.7131,
-      "p_hist_drift": 0.7544
     },
     {
       "ticker": "CLX",
@@ -5906,19 +5919,6 @@
       "mu_hist": 0.0468,
       "p_zero_drift": 0.7254,
       "p_hist_drift": 0.7529
-    },
-    {
-      "ticker": "CTRE",
-      "name": "CareTrust REIT, Inc",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 37.95,
-      "sigma": 0.245,
-      "mu_hist": 0.0673,
-      "p_zero_drift": 0.6807,
-      "p_hist_drift": 0.7522
     },
     {
       "ticker": "CAR",
@@ -6300,6 +6300,19 @@
       "p_hist_drift": 0.7405
     },
     {
+      "ticker": "O",
+      "name": "Realty Income Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 57.68,
+      "sigma": 0.1697,
+      "mu_hist": 0.0696,
+      "p_zero_drift": 0.6233,
+      "p_hist_drift": 0.7405
+    },
+    {
       "ticker": "CRS",
       "name": "Carpenter Technology Corp",
       "name_zh": "",
@@ -6470,19 +6483,6 @@
       "p_hist_drift": 0.7344
     },
     {
-      "ticker": "O",
-      "name": "Realty Income Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 57.68,
-      "sigma": 0.1711,
-      "mu_hist": 0.0649,
-      "p_zero_drift": 0.6249,
-      "p_hist_drift": 0.7335
-    },
-    {
       "ticker": "DUOL",
       "name": "Duolingo, Inc.",
       "name_zh": "",
@@ -6587,6 +6587,20 @@
       "p_hist_drift": 0.7293
     },
     {
+      "ticker": "CMCSA",
+      "name": "Comcast Corporation",
+      "name_zh": "康卡斯特",
+      "idx": [
+        "Nasdaq100",
+        "S&P500"
+      ],
+      "s0": 27.28,
+      "sigma": 0.3313,
+      "mu_hist": 0.023,
+      "p_zero_drift": 0.712,
+      "p_hist_drift": 0.7292
+    },
+    {
       "ticker": "CAT",
       "name": "Caterpillar Inc.",
       "name_zh": "卡特彼勒",
@@ -6597,20 +6611,6 @@
       "sigma": 0.4705,
       "mu_hist": -0.0084,
       "p_zero_drift": 0.7331,
-      "p_hist_drift": 0.729
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "name_zh": "康卡斯特",
-      "idx": [
-        "Nasdaq100",
-        "S&P500"
-      ],
-      "s0": 27.27,
-      "sigma": 0.3314,
-      "mu_hist": 0.0228,
-      "p_zero_drift": 0.712,
       "p_hist_drift": 0.729
     },
     {
@@ -7500,6 +7500,32 @@
       "p_hist_drift": 0.6854
     },
     {
+      "ticker": "ADC",
+      "name": "Agree Realty Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 71.46,
+      "sigma": 0.1874,
+      "mu_hist": 0.028,
+      "p_zero_drift": 0.6411,
+      "p_hist_drift": 0.684
+    },
+    {
+      "ticker": "FITB",
+      "name": "Fifth Third Bancorp",
+      "name_zh": "第五三銀行",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 45.76,
+      "sigma": 0.2429,
+      "mu_hist": 0.0039,
+      "p_zero_drift": 0.6796,
+      "p_hist_drift": 0.684
+    },
+    {
       "ticker": "CFR",
       "name": "Cullen/Frost Bankers Inc.",
       "name_zh": "",
@@ -7644,19 +7670,6 @@
       "p_hist_drift": 0.6791
     },
     {
-      "ticker": "ADC",
-      "name": "Agree Realty Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 71.46,
-      "sigma": 0.1882,
-      "mu_hist": 0.0242,
-      "p_zero_drift": 0.6419,
-      "p_hist_drift": 0.6789
-    },
-    {
       "ticker": "FE",
       "name": "FirstEnergy Corp.",
       "name_zh": "",
@@ -7709,19 +7722,6 @@
       "p_hist_drift": 0.6745
     },
     {
-      "ticker": "FITB",
-      "name": "Fifth Third Bancorp",
-      "name_zh": "第五三銀行",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 45.76,
-      "sigma": 0.2437,
-      "mu_hist": -0.0052,
-      "p_zero_drift": 0.6801,
-      "p_hist_drift": 0.6743
-    },
-    {
       "ticker": "KBR",
       "name": "KBR, Inc.",
       "name_zh": "",
@@ -7761,6 +7761,19 @@
       "p_hist_drift": 0.6732
     },
     {
+      "ticker": "WPC",
+      "name": "W.P. Carey Inc. (REIT)",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 62.21,
+      "sigma": 0.1838,
+      "mu_hist": 0.0222,
+      "p_zero_drift": 0.6378,
+      "p_hist_drift": 0.6728
+    },
+    {
       "ticker": "EXC",
       "name": "Exelon Corporation",
       "name_zh": "",
@@ -7786,6 +7799,19 @@
       "mu_hist": -0.0234,
       "p_zero_drift": 0.6944,
       "p_hist_drift": 0.6718
+    },
+    {
+      "ticker": "STAG",
+      "name": "STAG INDUSTRIAL, INC.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 36.17,
+      "sigma": 0.1938,
+      "mu_hist": 0.0166,
+      "p_zero_drift": 0.6468,
+      "p_hist_drift": 0.6714
     },
     {
       "ticker": "GEHC",
@@ -7856,6 +7882,19 @@
       "p_hist_drift": 0.6701
     },
     {
+      "ticker": "SUI",
+      "name": "Sun Communities, Inc",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 119.39,
+      "sigma": 0.2317,
+      "mu_hist": -0.0038,
+      "p_zero_drift": 0.6734,
+      "p_hist_drift": 0.6689
+    },
+    {
       "ticker": "SCI",
       "name": "Service Corporation International",
       "name_zh": "",
@@ -7921,6 +7960,19 @@
       "mu_hist": -0.0256,
       "p_zero_drift": 0.6928,
       "p_hist_drift": 0.6677
+    },
+    {
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
+      "name_zh": "美國合眾銀行",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 51.65,
+      "sigma": 0.2263,
+      "mu_hist": -0.0022,
+      "p_zero_drift": 0.6702,
+      "p_hist_drift": 0.6676
     },
     {
       "ticker": "PHM",
@@ -8159,19 +8211,6 @@
       "p_hist_drift": 0.6589
     },
     {
-      "ticker": "SUI",
-      "name": "Sun Communities, Inc",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 119.39,
-      "sigma": 0.2328,
-      "mu_hist": -0.0131,
-      "p_zero_drift": 0.6741,
-      "p_hist_drift": 0.6586
-    },
-    {
       "ticker": "SNA",
       "name": "Snap-on Incorporated",
       "name_zh": "",
@@ -8183,32 +8222,6 @@
       "mu_hist": 0.0096,
       "p_zero_drift": 0.643,
       "p_hist_drift": 0.6578
-    },
-    {
-      "ticker": "STAG",
-      "name": "STAG INDUSTRIAL, INC.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 36.17,
-      "sigma": 0.1962,
-      "mu_hist": 0.0061,
-      "p_zero_drift": 0.6488,
-      "p_hist_drift": 0.6577
-    },
-    {
-      "ticker": "USB",
-      "name": "U.S. Bancorp",
-      "name_zh": "美國合眾銀行",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 51.65,
-      "sigma": 0.2277,
-      "mu_hist": -0.0125,
-      "p_zero_drift": 0.6711,
-      "p_hist_drift": 0.6558
     },
     {
       "ticker": "GOOGL",
@@ -8275,19 +8288,6 @@
       "mu_hist": -0.1032,
       "p_zero_drift": 0.722,
       "p_hist_drift": 0.6542
-    },
-    {
-      "ticker": "WPC",
-      "name": "W.P. Carey Inc. (REIT)",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 62.21,
-      "sigma": 0.1896,
-      "mu_hist": 0.0072,
-      "p_zero_drift": 0.6431,
-      "p_hist_drift": 0.6541
     },
     {
       "ticker": "FN",
@@ -8420,6 +8420,19 @@
       "p_hist_drift": 0.6505
     },
     {
+      "ticker": "REXR",
+      "name": "REXFORD INDUSTRIAL REALTY, INC.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 35.82,
+      "sigma": 0.2712,
+      "mu_hist": -0.0429,
+      "p_zero_drift": 0.6927,
+      "p_hist_drift": 0.6504
+    },
+    {
       "ticker": "MS",
       "name": "Morgan Stanley",
       "name_zh": "摩根士丹利",
@@ -8470,6 +8483,19 @@
       "mu_hist": -0.0855,
       "p_zero_drift": 0.7136,
       "p_hist_drift": 0.6488
+    },
+    {
+      "ticker": "FR",
+      "name": "First Industrial Realty Trust, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 54.91,
+      "sigma": 0.2219,
+      "mu_hist": -0.0156,
+      "p_zero_drift": 0.6675,
+      "p_hist_drift": 0.6477
     },
     {
       "ticker": "AMP",
@@ -8605,19 +8631,6 @@
       "p_hist_drift": 0.6401
     },
     {
-      "ticker": "REXR",
-      "name": "REXFORD INDUSTRIAL REALTY, INC.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 35.82,
-      "sigma": 0.2732,
-      "mu_hist": -0.0548,
-      "p_zero_drift": 0.6935,
-      "p_hist_drift": 0.6397
-    },
-    {
       "ticker": "OZK",
       "name": "Bank OZK",
       "name_zh": "",
@@ -8629,19 +8642,6 @@
       "mu_hist": -0.0339,
       "p_zero_drift": 0.6783,
       "p_hist_drift": 0.6393
-    },
-    {
-      "ticker": "FR",
-      "name": "First Industrial Realty Trust, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 54.91,
-      "sigma": 0.2234,
-      "mu_hist": -0.0246,
-      "p_zero_drift": 0.6684,
-      "p_hist_drift": 0.6376
     },
     {
       "ticker": "CARR",
@@ -8684,6 +8684,19 @@
       "p_hist_drift": 0.6356
     },
     {
+      "ticker": "KRC",
+      "name": "Kilroy Realty Corp.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 32.33,
+      "sigma": 0.3134,
+      "mu_hist": -0.0863,
+      "p_zero_drift": 0.7072,
+      "p_hist_drift": 0.6353
+    },
+    {
       "ticker": "EXPE",
       "name": "Expedia Group, Inc.",
       "name_zh": "智遊網",
@@ -8708,6 +8721,19 @@
       "mu_hist": -0.1121,
       "p_zero_drift": 0.7161,
       "p_hist_drift": 0.6341
+    },
+    {
+      "ticker": "PCG",
+      "name": "PG&E Corporation",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 14.49,
+      "sigma": 0.3105,
+      "mu_hist": -0.086,
+      "p_zero_drift": 0.7063,
+      "p_hist_drift": 0.6339
     },
     {
       "ticker": "AVAV",
@@ -8854,19 +8880,6 @@
       "p_hist_drift": 0.6298
     },
     {
-      "ticker": "PCG",
-      "name": "PG&E Corporation",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 14.49,
-      "sigma": 0.3109,
-      "mu_hist": -0.0911,
-      "p_zero_drift": 0.7065,
-      "p_hist_drift": 0.6298
-    },
-    {
       "ticker": "AVY",
       "name": "Avery Dennison Corporation",
       "name_zh": "",
@@ -8878,6 +8891,19 @@
       "mu_hist": -0.0329,
       "p_zero_drift": 0.6703,
       "p_hist_drift": 0.6296
+    },
+    {
+      "ticker": "BXP",
+      "name": "BXP, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 60.77,
+      "sigma": 0.2856,
+      "mu_hist": -0.074,
+      "p_zero_drift": 0.6982,
+      "p_hist_drift": 0.6292
     },
     {
       "ticker": "MCO",
@@ -8958,6 +8984,19 @@
       "p_hist_drift": 0.6258
     },
     {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 37.94,
+      "sigma": 0.4412,
+      "mu_hist": -0.1888,
+      "p_zero_drift": 0.7304,
+      "p_hist_drift": 0.6256
+    },
+    {
       "ticker": "JPM",
       "name": "JPMorgan Chase & Co.",
       "name_zh": "摩根大通",
@@ -8980,7 +9019,7 @@
       ],
       "s0": 168.82,
       "sigma": 0.4031,
-      "mu_hist": -0.1654,
+      "mu_hist": -0.1653,
       "p_zero_drift": 0.7257,
       "p_hist_drift": 0.6236
     },
@@ -9009,19 +9048,6 @@
       "mu_hist": -0.2737,
       "p_zero_drift": 0.7381,
       "p_hist_drift": 0.6223
-    },
-    {
-      "ticker": "KRC",
-      "name": "Kilroy Realty Corp.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 32.33,
-      "sigma": 0.3148,
-      "mu_hist": -0.1028,
-      "p_zero_drift": 0.7076,
-      "p_hist_drift": 0.6222
     },
     {
       "ticker": "CTVA",
@@ -9076,19 +9102,6 @@
       "p_hist_drift": 0.6202
     },
     {
-      "ticker": "BXP",
-      "name": "BXP, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 60.77,
-      "sigma": 0.2879,
-      "mu_hist": -0.0853,
-      "p_zero_drift": 0.6991,
-      "p_hist_drift": 0.6201
-    },
-    {
       "ticker": "RH",
       "name": "RH",
       "name_zh": "",
@@ -9113,19 +9126,6 @@
       "mu_hist": -0.2302,
       "p_zero_drift": 0.7342,
       "p_hist_drift": 0.6195
-    },
-    {
-      "ticker": "ARE",
-      "name": "Alexandria Real Estate Equities, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 37.94,
-      "sigma": 0.4452,
-      "mu_hist": -0.207,
-      "p_zero_drift": 0.7308,
-      "p_hist_drift": 0.617
     },
     {
       "ticker": "MGM",
@@ -10017,6 +10017,19 @@
       "p_hist_drift": 0.5788
     },
     {
+      "ticker": "CELH",
+      "name": "Celsius Holdings, Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 31.92,
+      "sigma": 0.5483,
+      "mu_hist": -0.3684,
+      "p_zero_drift": 0.7377,
+      "p_hist_drift": 0.5783
+    },
+    {
       "ticker": "NRG",
       "name": "NRG Energy, Inc.",
       "name_zh": "",
@@ -10030,19 +10043,6 @@
       "p_hist_drift": 0.5783
     },
     {
-      "ticker": "CELH",
-      "name": "Celsius Holdings, Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 31.92,
-      "sigma": 0.5483,
-      "mu_hist": -0.3686,
-      "p_zero_drift": 0.7377,
-      "p_hist_drift": 0.5782
-    },
-    {
       "ticker": "IP",
       "name": "International Paper Company",
       "name_zh": "",
@@ -10054,6 +10054,19 @@
       "mu_hist": -0.2657,
       "p_zero_drift": 0.7295,
       "p_hist_drift": 0.578
+    },
+    {
+      "ticker": "SYK",
+      "name": "Stryker Corporation",
+      "name_zh": "史賽克",
+      "idx": [
+        "S&P500"
+      ],
+      "s0": 289.61,
+      "sigma": 0.3472,
+      "mu_hist": -0.1869,
+      "p_zero_drift": 0.7157,
+      "p_hist_drift": 0.5768
     },
     {
       "ticker": "KNF",
@@ -10092,19 +10105,6 @@
       "sigma": 0.5406,
       "mu_hist": -0.3701,
       "p_zero_drift": 0.7374,
-      "p_hist_drift": 0.5745
-    },
-    {
-      "ticker": "SYK",
-      "name": "Stryker Corporation",
-      "name_zh": "史賽克",
-      "idx": [
-        "S&P500"
-      ],
-      "s0": 289.61,
-      "sigma": 0.3474,
-      "mu_hist": -0.1901,
-      "p_zero_drift": 0.7157,
       "p_hist_drift": 0.5745
     },
     {
@@ -10479,10 +10479,10 @@
         "S&P400"
       ],
       "s0": 72.6,
-      "sigma": 0.51,
+      "sigma": 0.5098,
       "mu_hist": -0.4,
       "p_zero_drift": 0.7359,
-      "p_hist_drift": 0.5476
+      "p_hist_drift": 0.5475
     },
     {
       "ticker": "UGI",
@@ -10610,9 +10610,9 @@
       ],
       "s0": 19.75,
       "sigma": 0.2751,
-      "mu_hist": -0.1555,
-      "p_zero_drift": 0.6942,
-      "p_hist_drift": 0.5407
+      "mu_hist": -0.1553,
+      "p_zero_drift": 0.6943,
+      "p_hist_drift": 0.5409
     },
     {
       "ticker": "BX",
@@ -10666,6 +10666,19 @@
       "mu_hist": -0.2907,
       "p_zero_drift": 0.7238,
       "p_hist_drift": 0.5362
+    },
+    {
+      "ticker": "NLY",
+      "name": "Annaly Capital Management. Inc.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 17.1,
+      "sigma": 0.2381,
+      "mu_hist": -0.1197,
+      "p_zero_drift": 0.6771,
+      "p_hist_drift": 0.536
     },
     {
       "ticker": "LDOS",
@@ -10771,6 +10784,19 @@
       "mu_hist": -0.2748,
       "p_zero_drift": 0.7196,
       "p_hist_drift": 0.528
+    },
+    {
+      "ticker": "AGNC",
+      "name": "AGNC Investment Corp.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 7.89,
+      "sigma": 0.2667,
+      "mu_hist": -0.1603,
+      "p_zero_drift": 0.6908,
+      "p_hist_drift": 0.5265
     },
     {
       "ticker": "PEGA",
@@ -10943,19 +10969,6 @@
       "p_hist_drift": 0.5125
     },
     {
-      "ticker": "AGNC",
-      "name": "AGNC Investment Corp.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 7.89,
-      "sigma": 0.2674,
-      "mu_hist": -0.1754,
-      "p_zero_drift": 0.6911,
-      "p_hist_drift": 0.512
-    },
-    {
       "ticker": "WY",
       "name": "Weyerhaeuser Company",
       "name_zh": "",
@@ -11119,10 +11132,10 @@
         "S&P500"
       ],
       "s0": 332.64,
-      "sigma": 0.4163,
-      "mu_hist": -0.3837,
-      "p_zero_drift": 0.7275,
-      "p_hist_drift": 0.4987
+      "sigma": 0.4156,
+      "mu_hist": -0.3798,
+      "p_zero_drift": 0.7274,
+      "p_hist_drift": 0.5004
     },
     {
       "ticker": "CRM",
@@ -11164,19 +11177,6 @@
       "p_hist_drift": 0.4963
     },
     {
-      "ticker": "NLY",
-      "name": "Annaly Capital Management. Inc.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 17.1,
-      "sigma": 0.245,
-      "mu_hist": -0.1628,
-      "p_zero_drift": 0.6807,
-      "p_hist_drift": 0.4958
-    },
-    {
       "ticker": "SRE",
       "name": "Sempra",
       "name_zh": "",
@@ -11201,6 +11201,19 @@
       "mu_hist": -0.4,
       "p_zero_drift": 0.7282,
       "p_hist_drift": 0.4935
+    },
+    {
+      "ticker": "NFG",
+      "name": "National Fuel Gas Co.",
+      "name_zh": "",
+      "idx": [
+        "S&P400"
+      ],
+      "s0": 68.95,
+      "sigma": 0.2156,
+      "mu_hist": -0.1292,
+      "p_zero_drift": 0.6633,
+      "p_hist_drift": 0.4917
     },
     {
       "ticker": "JEF",
@@ -11266,19 +11279,6 @@
       "mu_hist": -0.3494,
       "p_zero_drift": 0.7209,
       "p_hist_drift": 0.4837
-    },
-    {
-      "ticker": "NFG",
-      "name": "National Fuel Gas Co.",
-      "name_zh": "",
-      "idx": [
-        "S&P400"
-      ],
-      "s0": 68.95,
-      "sigma": 0.2163,
-      "mu_hist": -0.1372,
-      "p_zero_drift": 0.6638,
-      "p_hist_drift": 0.4826
     },
     {
       "ticker": "BA",
@@ -11837,10 +11837,10 @@
         "S&P400"
       ],
       "s0": 10.62,
-      "sigma": 0.2854,
+      "sigma": 0.2805,
       "mu_hist": -0.4,
-      "p_zero_drift": 0.6982,
-      "p_hist_drift": 0.3407
+      "p_zero_drift": 0.6963,
+      "p_hist_drift": 0.3327
     },
     {
       "ticker": "COF",
